@@ -1,9 +1,30 @@
 import m2lEsxi from '../assets/case-studies/m2l-esxi.png'
+import packagingOuestpackPlanche from '../assets/case-studies/packaging-ouestpack-planche.png'
 import pamHeatmap from '../assets/case-studies/pam-heatmap.png'
 import prdPoster from '../assets/case-studies/prd-poster.png'
 import CaseStudyThumb from './CaseStudyThumb'
 import Reveal from './Reveal'
 import SectionHead from './SectionHead'
+
+function CubeIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 2.5 20.5 7.25v9.5L12 21.5l-8.5-4.75v-9.5L12 2.5Z" />
+      <path d="M12 12 20.5 7.25" />
+      <path d="M12 12 3.5 7.25" />
+      <path d="M12 12v9.5" />
+    </svg>
+  )
+}
 
 function CpuIcon({ className }: { className?: string }) {
   return (
@@ -130,6 +151,18 @@ interface Project {
 }
 
 const PROJECTS: Project[] = [
+  {
+    title: 'Packaging IA',
+    category: 'IA générative · 3D · Web',
+    description:
+      "Pipeline local complet (ComfyUI, Hunyuan3D-2, Blender, MiniMax H3) : packshots 2D par grille, texturation 3D déterministe par projection 4 vues, vidéo produit et famille de 6 formats Ouest Pack, prolongés par un site produit 3D en three.js.",
+    result:
+      'Modèle GLB packaging-grade (texte net au pixel) ; 6 formats Ouest Pack validés et exposés en 3D sur un site three.js.',
+    tags: ['ComfyUI', 'Python', 'Blender', 'glTF', 'three.js', 'CUDA', 'Hunyuan3D-2', 'MiniMax H3'],
+    icon: CubeIcon,
+    caseStudy: '#/packaging-ai',
+    image: packagingOuestpackPlanche,
+  },
   {
     title: 'ECAMBOT',
     category: 'Robotique & vision',

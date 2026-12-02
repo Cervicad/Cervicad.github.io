@@ -7,6 +7,7 @@ import CaseStudyFamoco from './routes/CaseStudyFamoco'
 import CaseStudyM2L from './routes/CaseStudyM2L'
 import CaseStudyOrange from './routes/CaseStudyOrange'
 import CaseStudyOuestPack from './routes/CaseStudyOuestPack'
+import CaseStudyPackagingAI from './routes/CaseStudyPackagingAI'
 import CaseStudyPAM from './routes/CaseStudyPAM'
 import CaseStudyPRD from './routes/CaseStudyPRD'
 import CaseStudySyneric from './routes/CaseStudySyneric'
@@ -14,8 +15,8 @@ import CaseStudyWorkaway from './routes/CaseStudyWorkaway'
 import HomePage from './routes/HomePage'
 
 /* Routing des études de cas : routes #/orange, #/famoco, #/m2l, #/prd, #/pam,
-   #/syneric, #/ouestpack, #/workaway. Toute autre valeur de hash (ou aucune)
-   affiche le one-page. */
+   #/syneric, #/ouestpack, #/workaway, #/packaging-ai. Toute autre valeur de
+   hash (ou aucune) affiche le one-page. */
 const CASE_ROUTES: Record<string, ComponentType> = {
   '#/orange': CaseStudyOrange,
   '#/famoco': CaseStudyFamoco,
@@ -25,6 +26,7 @@ const CASE_ROUTES: Record<string, ComponentType> = {
   '#/syneric': CaseStudySyneric,
   '#/ouestpack': CaseStudyOuestPack,
   '#/workaway': CaseStudyWorkaway,
+  '#/packaging-ai': CaseStudyPackagingAI,
 }
 
 export default function App() {

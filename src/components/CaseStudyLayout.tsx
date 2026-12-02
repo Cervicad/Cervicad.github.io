@@ -1,9 +1,16 @@
 import Reveal from './Reveal'
 
+export interface CaseStudyVideo {
+  /* Vignette affichée par le navigateur avant la lecture. */
+  poster?: string
+}
+
 export interface CaseStudyImage {
   src: string
   alt: string
   caption: string
+  /* Figure vidéo : <video> à la place de <img>, alt sert alors de libellé accessible. */
+  video?: CaseStudyVideo
 }
 
 export interface CaseStudySection {
@@ -48,6 +55,9 @@ function WarningIcon({ className }: { className?: string }) {
     </svg>
   )
 }
+
+/* Classes communes au média d'une figure (image ou vidéo). */
+const FIGURE_MEDIA_CLASS = 'w-full overflow-hidden rounded-xl border border-line bg-card'
 
 /** Layout commun des études de cas : breadcrumb, en-tête, contexte, solution, résultats, suite. */
 export default function CaseStudyLayout({
@@ -124,12 +134,24 @@ export default function CaseStudyLayout({
                 <p className="mt-2 leading-relaxed text-body">{section.body}</p>
                 {section.images?.map((image, imageIndex) => (
                   <figure key={image.src} className="mt-4">
-                    <img
-                      src={image.src}
-                      alt={image.alt}
-                      loading="lazy"
-                      className="w-full overflow-hidden rounded-xl border border-line bg-card"
-                    />
+                    {image.video ? (
+                      <video
+                        src={image.src}
+                        poster={image.video.poster}
+                        controls
+                        preload="metadata"
+                        playsInline
+                        aria-label={image.alt}
+                        className={FIGURE_MEDIA_CLASS}
+                      />
+                    ) : (
+                      <img
+                        src={image.src}
+                        alt={image.alt}
+                        loading="lazy"
+                        className={FIGURE_MEDIA_CLASS}
+                      />
+                    )}
                     <figcaption className="mt-2 font-mono text-[11px] text-muted">
                       fig. {String((figureOffsets.get(section.heading) ?? 0) + imageIndex + 1).padStart(2, '0')} — {image.caption}
                     </figcaption>

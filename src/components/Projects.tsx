@@ -1,3 +1,4 @@
+import agrisenseParcelles from '../assets/case-studies/agrisense-parcelles.png'
 import m2lEsxi from '../assets/case-studies/m2l-esxi.png'
 import packagingOuestpackPlanche from '../assets/case-studies/packaging-ouestpack-planche.png'
 import pamHeatmap from '../assets/case-studies/pam-heatmap.png'
@@ -22,6 +23,25 @@ function CubeIcon({ className }: { className?: string }) {
       <path d="M12 12 20.5 7.25" />
       <path d="M12 12 3.5 7.25" />
       <path d="M12 12v9.5" />
+    </svg>
+  )
+}
+
+function SproutIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 21v-8" />
+      <path d="M12 13c0-4 3-7 8-7 0 4-3 7-8 7Z" />
+      <path d="M12 17c0-3-2.5-5-6-5 0 3 2.5 5 6 5Z" />
     </svg>
   )
 }
@@ -162,6 +182,18 @@ const PROJECTS: Project[] = [
     icon: CubeIcon,
     caseStudy: '#/packaging-ai',
     image: packagingOuestpackPlanche,
+  },
+  {
+    title: 'AgriSense',
+    category: 'C · SIG · Télédétection',
+    description:
+      "Application de bureau en C11 (SDL2, interface dessinée à la main) qui mesure le NDVI de chaque parcelle à partir de Sentinel-2, en déduit des zones de vigueur et une tendance sur douze mois — hors ligne d'abord, aucune donnée ne quitte le PC.",
+    result:
+      'NDVI validé contre QGIS à 5,7·10⁻⁸ près sur 40 950 pixels ; zones de vigueur reconnues sur le terrain.',
+    tags: ['C', 'SDL2', 'Sentinel-2', 'NDVI', 'GeoTIFF', 'CMake', 'GitHub Actions', 'Android'],
+    icon: SproutIcon,
+    caseStudy: '#/agrisense',
+    image: agrisenseParcelles,
   },
   {
     title: 'ECAMBOT',

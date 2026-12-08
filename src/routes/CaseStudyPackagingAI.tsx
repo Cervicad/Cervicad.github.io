@@ -21,7 +21,7 @@ export default function CaseStudyPackagingAI() {
       context={[
         "L'objectif est de produire de bout en bout, en local sur une station RTX 5070 Ti 16 Go, l'ensemble des visuels produits d'une marque alimentaire fictive (« GOURMANDE », madeleines) puis d'une charte client réelle (Ouest Pack, bleu et blanc) : packshots 2D fidèles à un layout imposé, modèles 3D texturés exploitables dans tout viewer glTF, vidéos produit éditoriales et déclinaison en 6 formats industriels.",
         "La contrainte forte porte sur la fidélité au layout — position des zones, lisibilité du texte imprimé au verso, couleurs de marque — sans tolérer un texte de dos flou ni une bande de couleur perdue par le générateur.",
-        "Le projet se prolonge ensuite pour Ouest Pack : transformer les packshots générés en modèles 3D manipulables et les intégrer à un site produit — carrousel des 6 formats et fiches détaillées — publié comme démonstrateur, sans inventer aucun fait sur l'entreprise.",
+        "Le projet se prolonge ensuite pour Ouest Pack : transformer les packshots générés en modèles 3D manipulables et les intégrer à un site produit — carrousel des 6 formats et fiches détaillées — en maquette, en attente de mise en ligne, sans inventer aucun fait sur l'entreprise.",
       ]}
       constraints="fidélité stricte au layout et à la typographie · exécution 100 % locale (16 Go VRAM) · export glTF conforme multi-viewers · aucun fait inventé sur l'entreprise : mentions « à valider » tant que non confirmées"
       sections={[
@@ -109,7 +109,7 @@ export default function CaseStudyPackagingAI() {
           label: 'machines d\u2019emballage intégrées en GLB animés dans les fiches produit',
         },
       ]}
-      analysis="Chaîne complète et reproductible livrant un GLB packaging-grade conforme glTF (madeleines_standalone.glb), une custom node et un script standalone de projection 4 vues, un agent Blender headless, la planche 6 formats Ouest Pack, un générateur de prompts multi-chaînes, un runner API ComfyUI et une suite d'outils de diagnostic 3D. Le prolongement en fait un site démonstrateur : 6 modèles GLB, un carrousel three.js et des fiches produit servies en statique, où chaque information non confirmée sur l'entreprise reste marquée « à valider »."
+      analysis="Chaîne complète et reproductible livrant un GLB packaging-grade conforme glTF (madeleines_standalone.glb), une custom node et un script standalone de projection 4 vues, un agent Blender headless, la planche 6 formats Ouest Pack, un générateur de prompts multi-chaînes, un runner API ComfyUI et une suite d'outils de diagnostic 3D. Le prolongement en fait un prototype de site : 6 modèles GLB, un carrousel three.js et des fiches produit servies en statique, où chaque information non confirmée sur l'entreprise reste marquée « à valider »."
       nextSteps={[
         'Turntable vidéo du modèle 3D via un renderer nvdiffrast en batch',
         'Déclinaison kraft des 6 formats industriels Ouest Pack',

@@ -1,5 +1,6 @@
 import agrisenseParcelles from '../assets/case-studies/agrisense-parcelles.png'
 import m2lEsxi from '../assets/case-studies/m2l-esxi.png'
+import packprotoAr from '../assets/case-studies/packproto-ar.jpg'
 import packagingOuestpackPlanche from '../assets/case-studies/packaging-ouestpack-planche.png'
 import pamHeatmap from '../assets/case-studies/pam-heatmap.png'
 import prdPoster from '../assets/case-studies/prd-poster.png'
@@ -42,6 +43,26 @@ function SproutIcon({ className }: { className?: string }) {
       <path d="M12 21v-8" />
       <path d="M12 13c0-4 3-7 8-7 0 4-3 7-8 7Z" />
       <path d="M12 17c0-3-2.5-5-6-5 0 3 2.5 5 6 5Z" />
+    </svg>
+  )
+}
+
+function ChatIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" />
+      <line x1="8" y1="10" x2="8.01" y2="10" />
+      <line x1="12" y1="10" x2="12.01" y2="10" />
+      <line x1="16" y1="10" x2="16.01" y2="10" />
     </svg>
   )
 }
@@ -194,6 +215,18 @@ const PROJECTS: Project[] = [
     icon: SproutIcon,
     caseStudy: '#/agrisense',
     image: agrisenseParcelles,
+  },
+  {
+    title: 'Packproto',
+    category: 'Agents IA · 3D · RGPD',
+    description:
+      "Service sur WhatsApp où des agents IA transforment le plan de découpe d'un emballage en rendus réalistes et en modèle 3D manipulable dans le navigateur. Projet porté de bout en bout : arbitrages, garde-fous et recette ; intégration réalisée par des agents OpenClaw.",
+    result:
+      'Parcours complet testé de bout en bout et service en ligne : trois vues et un modèle GLB en environ 100 s, environ 140 variantes 3D par sachet.',
+    tags: ['Agents IA', 'OpenClaw', 'TypeScript', 'WhatsApp Business', 'Blender', 'glTF', 'FLUX', 'PHP'],
+    icon: ChatIcon,
+    caseStudy: '#/packproto',
+    image: packprotoAr,
   },
   {
     title: 'ECAMBOT',

@@ -28,9 +28,9 @@ const EXPERIENCES: ExperienceItem[] = [
     caseStudy: { href: '#/orange', label: 'Orange Innovation' },
     image: orangeCarto,
     bullets: [
-      "Conception d'une architecture de mesure de performance réseau (latence, gigue, pertes) via les protocoles TWAMP, STAMP, IOAM et MPLS.",
-      "Création de scripts Shell pour l'injection de paquets MPLS bruts (hexadécimal) et développement de scripts AWK pour le parsing de captures tcpdump.",
-      "Exploitation du protocole ISIS pour la cartographie automatique du réseau et implémentation d'une IHM dynamique affichant le parcours des paquets en temps réel.",
+      "Conception d'une architecture de mesure de performance réseau (latence, gigue, pertes) via les protocoles TWAMP, STAMP, ICMP, IP, IOAM et MPLS.",
+      "Création de 11 scripts Shell pour l'injection de paquets MPLS bruts (hexadécimal) et développement de scripts AWK pour le parsing de captures tcpdump.",
+      "Exploitation du protocole ISIS pour la cartographie automatique de 12 réseaux différents et implémentation d'une IHM dynamique affichant le parcours des paquets en temps réel.",
       "Conteneurisation Alpine (ratio 40:1), tuning système (chrt, précision à 24 µs) et validation des perturbations sur équipements Cisco, Juniper, Nokia, Arista et simulateur Anue.",
     ],
     tags: [
@@ -54,7 +54,7 @@ const EXPERIENCES: ExperienceItem[] = [
     image: famocoPayout,
     bullets: [
       "Développement du portail Famoco Pay Portal (400+ clients) : gestion des transactions, réseaux de distribution, marchands et clients.",
-      "Conception d'IHM en Angular avec architecture modulaire : composants personnalisés et services dédiés (HTML, TypeScript, SCSS).",
+      "Conception d'IHM en Angular avec architecture modulaire : 8 composants personnalisés et 7 services dédiés (HTML, TypeScript, SCSS).",
       'Développement backend en Java Spring : contrôleurs, services, DAO, DTO, mappeurs et intégration de bases de données Dockerisées.',
       "Collecte et analyse de métriques système (ESXi, Smart-Implant, ZigBee, Jeedom) pour la supervision d'infrastructures industrielles (cuves de solvant, contrôle de charge de véhicules électriques, salle serveurs).",
     ],
